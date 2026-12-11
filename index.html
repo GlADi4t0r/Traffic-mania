@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#101923">
+  <title>City Drive</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="game">
+    <div id="loading">Loading City Drive…</div>
+    <div id="error" role="alert" hidden></div>
+    <div id="hud" hidden>
+      <div class="brand">CITY <span>DRIVE</span></div>
+      <div id="status">0 km/h · Chase camera</div>
+      <div class="help">WASD / arrows · Space drift · Shift nitro · C camera · R reset</div>
+    </div>
+    <div id="touch-controls" hidden>
+      <div class="steering">
+        <button data-key="a" aria-label="Steer left">◀</button>
+        <button data-key="d" aria-label="Steer right">▶</button>
+      </div>
+      <div class="pedals">
+        <button data-key="w" aria-label="Accelerate">▲</button>
+        <button data-key="s" aria-label="Brake and reverse">▼</button>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="./game.js?v=grass-3"></script>
+</body>
+</html>
